@@ -1,0 +1,21 @@
+venv/
+__pycache__/
+*.pyc
+
+# data / features / checkpoints (kept out of git; too large)
+*_preprocessed/
+la_preprocessed/
+Pa_preprocessed/
+for_preprocessed/
+models/
+gradcam/
+*.pt
+*.pth
+
+# outputs
+*.png
+*.pdf
+!requirements.txt
+
+.ipynb_checkpoints/
+.DS_Store
